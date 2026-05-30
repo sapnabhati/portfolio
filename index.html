@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sapna Bhati - Personal Portfolio. Frontend Developer and Cybersecurity Enthusiast building secure, beautiful, and highly scalable digital experiences.">
+  <meta name="keywords" content="Sapna Bhati, Portfolio, Frontend Developer, Cybersecurity Enthusiast, Web Developer, React, SQL, Python, C++, Java">
+  <meta name="author" content="Sapna Bhati">
+  
+  <!-- Open Graph / Social Media Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sapna Bhati | Frontend Developer & Cybersecurity Enthusiast">
+  <meta property="og:description" content="Building secure and beautiful digital experiences. Explore projects, terminal bio, and tech stack.">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/150000000?v=4"> <!-- Fallback placeholder, updated dynamically -->
+  
+  <title>Sapna Bhati | Secure Portfolio</title>
+  
+  <!-- FontAwesome for Cyber Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="scanline">
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Background Canvas for Matrix Rain / Particles -->
+  <canvas id="matrix-canvas"></canvas>
+  
+  <!-- Ambient background glow fields -->
+  <div class="cyber-bg-glow glow-left" aria-hidden="true"></div>
+  <div class="cyber-bg-glow glow-right" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header id="main-header">
+    <a href="#home" class="logo" id="header-logo">
+      <i class="fa-solid fa-shield-halved logo-icon"></i>
+      <span class="logo-text">SAPNA BHATI</span><span>.sh</span>
+    </a>
+    
+    <nav aria-label="Main Navigation">
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#home" class="nav-item active" id="nav-home">Home</a></li>
+        <li><a href="#about" class="nav-item" id="nav-about">Terminal.md</a></li>
+        <li><a href="#skills" class="nav-item" id="nav-skills">Skills.env</a></li>
+        <li><a href="#projects" class="nav-item" id="nav-projects">Projects.bin</a></li>
+        <li><a href="#feedback" class="nav-item" id="nav-feedback">Logs.log</a></li>
+        <li><a href="#contact" class="nav-item" id="nav-contact">Contact.key</a></li>
+      </ul>
+    </nav>
+    
+    <div class="terminal-status" id="connection-status">
+      <span class="pulse-dot"></span>
+      <span class="mono">SECURE_LINK: ONLINE</span>
+    </div>
+    
+    <button class="menu-toggle" id="menu-burger" aria-label="Toggle Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-text">
+        <span class="hero-subtitle-tag mono" id="hero-tag">SYS_STATUS // ACTIVE</span>
+        <h1 class="hero-name glitch-text" data-text="SAPNA BHATI" id="hero-name-label">
+          SAPNA BHATI
+        </h1>
+        <div class="hero-role" aria-live="polite">
+          <span class="mono" id="typed-text"></span><span class="typed-cursor" aria-hidden="true">|</span>
+        </div>
+        <p class="hero-tagline" id="hero-tagline-text">
+          “Building secure and beautiful digital experiences”
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="cyber-btn" id="btn-view-projects">
+            <i class="fa-solid fa-code-fork"></i> View Projects
+          </a>
+          <a href="#contact" class="cyber-btn cyber-btn-secondary" id="btn-contact-me">
+            <i class="fa-solid fa-terminal"></i> Contact Me
+          </a>
+        </div>
+      </div>
+      
+      <div class="hero-visual">
+        <div class="radar-avatar-container">
+          <div class="radar-sweep" aria-hidden="true"></div>
+          <div class="radar-grid" aria-hidden="true"></div>
+          <div class="avatar-wrapper" id="profile-avatar-box">
+            <!-- Dynamically populated profile picture via GitHub API in app.js -->
+            <img src="https://github.com/sapnabhati.png" alt="Sapna Bhati Profile Picture" id="profile-img" onerror="this.src='https://avatars.githubusercontent.com/u/150000000?v=4'">
+            <span class="avatar-tag mono" id="avatar-ip">IP: 192.168.1.100</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ABOUT ME TERMINAL SECTION
+       ========================================== -->
+  <section class="about" id="about">
+    <div class="about-container">
+      <h2 class="section-title" data-title="ABOUT_ME.md" id="about-title">About_Me</h2>
+      
+      <div class="terminal cyber-panel" id="about-terminal">
+        <div class="terminal-header">
+          <div class="terminal-buttons" aria-hidden="true">
+            <span class="terminal-btn term-close"></span>
+            <span class="terminal-btn term-min"></span>
+            <span class="terminal-btn term-max"></span>
+          </div>
+          <div class="terminal-title">
+            <i class="fa-solid fa-terminal"></i> root@sapna-bhati:~ (ssh)
+          </div>
+          <div class="mono" style="font-size: 0.75rem; color: var(--neon-cyan)">UTF-8</div>
+        </div>
+        
+        <div class="terminal-body">
+          <div class="term-line">
+            <span class="term-prompt mono">guest@sapna-bhati-pc:~$ cat credentials.log</span>
+            <div class="term-output highlight-output">
+              <span class="mono" style="color: var(--neon-cyan)">[NAME]:</span> Sapna Bhati<br>
+              <span class="mono" style="color: var(--neon-cyan)">[ROLE]:</span> Frontend Developer | Cybersecurity Enthusiast<br>
+              <span class="mono" style="color: var(--neon-cyan)">[STATUS]:</span> Actively designing high-performance secure portals<br>
+              <span class="mono" style="color: var(--neon-cyan)">[TARGET]:</span> Crafting intuitive user interfaces and bulletproof web products
+            </div>
+          </div>
+          
+          <div class="term-line">
+            <span class="term-prompt mono">guest@sapna-bhati-pc:~$ cat profile_bio.txt</span>
+            <div class="term-output">
+              <p style="margin-bottom: 0.8rem;">
+                I am a dedicated <strong>Frontend Developer</strong> with a profound passion for <strong>Cybersecurity</strong>. I operate at the intersection of stunning design and robust digital security. I believe a beautiful interface is only as good as its underlying security posture.
+              </p>
+              <p>
+                My development philosophy centers around building **highly scalable, secure, and user-centric web applications**. I love writing clean code, decrypting complex logical puzzles, and keeping pace with both emerging frontend stacks and modern penetration testing methods.
+              </p>
+            </div>
+          </div>
+          
+          <div class="term-line">
+            <span class="term-prompt mono">guest@sapna-bhati-pc:~$ ls -l /capabilities</span>
+            <div class="term-grid">
+              <div class="term-stat-card">
+                <i class="fa-solid fa-cubes"></i>
+                <div>
+                  <span>Architecture</span>
+                  <strong>Component Driven</strong>
+                </div>
+              </div>
+              
+              <div class="term-stat-card">
+                <i class="fa-solid fa-shield-virus"></i>
+                <div>
+                  <span>Security</span>
+                  <strong>OWASP Core Guard</strong>
+                </div>
+              </div>
+              
+              <div class="term-stat-card">
+                <i class="fa-solid fa-gauge-high"></i>
+                <div>
+                  <span>Performance</span>
+                  <strong>SEO & Load Speed</strong>
+                </div>
+              </div>
+              
+              <div class="term-stat-card">
+                <i class="fa-solid fa-code"></i>
+                <div>
+                  <span>Standards</span>
+                  <strong>Semantic HTML5</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SKILLS SECTION
+       ========================================== -->
+  <section class="skills" id="skills">
+    <div class="skills-container">
+      <h2 class="section-title" data-title="SKILLS.env" id="skills-title">Core_Skills</h2>
+      
+      <!-- Category 1: Languages -->
+      <div class="skills-category cyber-panel" id="skills-cat-languages">
+        <div class="skills-category-header">
+          <i class="fa-solid fa-code-branch"></i>
+          <h3>Languages</h3>
+        </div>
+        <div class="skills-list">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-solid fa-code"></i> C / C++</span>
+              <span class="skill-percent" id="perc-cpp">85%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="85%" style="width: 0%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-brands fa-python"></i> Python</span>
+              <span class="skill-percent" id="perc-python">80%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="80%" style="width: 0%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-brands fa-java"></i> Java</span>
+              <span class="skill-percent" id="perc-java">75%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="75%" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Category 2: Web Frameworks -->
+      <div class="skills-category cyber-panel magenta-corners" id="skills-cat-web">
+        <div class="skills-category-header">
+          <i class="fa-solid fa-window-restore" style="color: var(--neon-magenta)"></i>
+          <h3>Web Development</h3>
+        </div>
+        <div class="skills-list">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-brands fa-react" style="color: var(--neon-magenta)"></i> React</span>
+              <span class="skill-percent" id="perc-react" style="color: var(--neon-magenta)">90%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="90%" style="width: 0%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-brands fa-js" style="color: var(--neon-magenta)"></i> JavaScript / ES6</span>
+              <span class="skill-percent" id="perc-js" style="color: var(--neon-magenta)">85%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="85%" style="width: 0%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-brands fa-css3-alt" style="color: var(--neon-magenta)"></i> CSS3 / Animations</span>
+              <span class="skill-percent" id="perc-css" style="color: var(--neon-magenta)">90%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="90%" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Category 3: Databases -->
+      <div class="skills-category cyber-panel" id="skills-cat-db">
+        <div class="skills-category-header">
+          <i class="fa-solid fa-database"></i>
+          <h3>Databases</h3>
+        </div>
+        <div class="skills-list">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-solid fa-server"></i> SQL</span>
+              <span class="skill-percent" id="perc-sql">80%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="80%" style="width: 0%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-solid fa-folder-open"></i> Relational Models</span>
+              <span class="skill-percent" id="perc-relational">75%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-percent="75%" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Highlight box -->
+      <div class="skills-highlight-box border-glow-cyan" id="skills-highlights">
+        <div class="skills-highlight-text">
+          <h4><i class="fa-solid fa-shield-halved" style="color: var(--neon-cyan)"></i> Focus Highlights: <span>Frontend &amp; Security</span></h4>
+          <p>Highly specialized in building responsive UX wireframes with defensive programming principles. Practicing secure coding guidelines to prevent injection risks and site cross-script leaks.</p>
+        </div>
+        <div class="skills-badge-container">
+          <span class="skill-badge" id="badge-1">Responsive UI</span>
+          <span class="skill-badge" id="badge-2">Defensive Coding</span>
+          <span class="skill-badge" id="badge-3">REST APIs</span>
+          <span class="skill-badge" id="badge-4">Pen-Testing Intro</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PROJECTS SECTION
+       ========================================== -->
+  <section class="projects" id="projects">
+    <div class="projects-container">
+      <h2 class="section-title" data-title="PROJECTS.bin" id="projects-title">Portfolio_Projects</h2>
+      
+      <!-- Featured Pinned Project: AI Study Planner with Smart Scheduling -->
+      <div class="featured-project border-glow-cyan" id="pinned-project-card">
+        <div class="featured-visual" aria-hidden="true">
+          <!-- A premium layout mockup representing a smart planner dashboard -->
+          <div class="planner-mockup">
+            <div class="planner-mock-nav">
+              <span><i class="fa-solid fa-circle-nodes"></i> Smart AI Planner</span>
+              <span>v1.2.0</span>
+            </div>
+            <div class="planner-mock-content">
+              <div class="planner-mock-sidebar">
+                <span class="active"><i class="fa-solid fa-table-cells-large"></i> Dashboard</span>
+                <span><i class="fa-solid fa-calendar-days"></i> Schedule</span>
+                <span><i class="fa-solid fa-chart-line"></i> Analytics</span>
+              </div>
+              <div class="planner-mock-main">
+                <div class="planner-mock-indicator">AUTOMATED OPTIMIZATION LOADED</div>
+                <div class="planner-mock-card">
+                  <h5>CS-401 Algorithms Study</h5>
+                  <p>Smart Allocation: 19:00 - 21:00. Focus density: HIGH.</p>
+                </div>
+                <div class="planner-mock-card" style="border-color: var(--neon-magenta)">
+                  <h5>System Test Run</h5>
+                  <p>Auto adjustment complete: Tasks scheduled around deadlines.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="featured-content">
+          <h3>AI Study Planner with Smart Scheduling</h3>
+          <p>
+            An advanced personal productivity platform that utilizes smart heuristic scheduling algorithms to allocate optimal time blocks for curriculum study. Adjusts task hierarchies dynamically based on study load, task complexity, and user cognitive readiness ratings.
+          </p>
+          <div class="featured-tags">
+            <span class="skill-badge" style="color: var(--neon-cyan); border-color: var(--neon-cyan)">React</span>
+            <span class="skill-badge" style="color: var(--neon-magenta); border-color: var(--neon-magenta)">Algorithms</span>
+            <span class="skill-badge" style="color: var(--neon-purple); border-color: var(--neon-purple)">Local Storage</span>
+            <span class="skill-badge" style="color: var(--terminal-amber); border-color: var(--terminal-amber)">Smart Scheduling</span>
+          </div>
+          <div class="featured-cta">
+            <a href="https://sapnabhati.github.io/AI-Study-Planner-with-Smart-Scheduling/" target="_blank" rel="noopener noreferrer" class="cyber-btn" id="btn-planner-demo">
+              <i class="fa-solid fa-circle-play"></i> Launch App
+            </a>
+            <a href="https://github.com/sapnabhati/AI-Study-Planner-with-Smart-Scheduling" target="_blank" rel="noopener noreferrer" class="cyber-btn cyber-btn-secondary" id="btn-planner-code">
+              <i class="fa-solid fa-code"></i> Source Code
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Dynamic GitHub Repositories Grid -->
+      <div class="projects-grid" id="github-repos-grid">
+        <!-- Injected via JavaScript in app.js. Shows placeholders in case of delay/failure -->
+        <div class="cyber-panel project-card" id="repo-placeholder-1">
+          <div class="project-top">
+            <i class="fa-regular fa-folder-open project-folder-icon" aria-hidden="true"></i>
+            <div class="project-links">
+              <span class="mono" style="font-size:0.75rem; color:var(--text-muted)">CONNECTING...</span>
+            </div>
+          </div>
+          <div>
+            <h4 class="project-title">Dynamic Repository Placeholder</h4>
+            <p class="project-desc">Initiating API handshakes with GitHub servers to load custom codebases. Standby...</p>
+            <div class="project-tech">
+              <span>SQL</span>
+              <span>Python</span>
+            </div>
+          </div>
+          <div class="project-stats">
+            <span><i class="fa-solid fa-star"></i> --</span>
+            <span><i class="fa-solid fa-code-fork"></i> --</span>
+          </div>
+        </div>
+        
+        <div class="cyber-panel project-card magenta-corners" id="repo-placeholder-2">
+          <div class="project-top">
+            <i class="fa-regular fa-folder-open project-folder-icon" aria-hidden="true" style="color:var(--neon-magenta)"></i>
+            <div class="project-links">
+              <span class="mono" style="font-size:0.75rem; color:var(--text-muted)">CONNECTING...</span>
+            </div>
+          </div>
+          <div>
+            <h4 class="project-title">Dynamic Codebase Placeholder</h4>
+            <p class="project-desc">Synchronizing repository metadata from github.com/sapnabhati. Refreshing details...</p>
+            <div class="project-tech">
+              <span>React</span>
+              <span>Java</span>
+            </div>
+          </div>
+          <div class="project-stats">
+            <span><i class="fa-solid fa-star"></i> --</span>
+            <span><i class="fa-solid fa-code-fork"></i> --</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT & SOCIALS SECTION
+       ========================================== -->
+  <section class="contact" id="contact">
+    <div class="contact-container">
+      
+      <div class="contact-info" id="contact-details-box">
+        <span class="contact-sub mono">NODE_ADDRESS // INBOUND</span>
+        <h2 class="contact-title">Establish Link</h2>
+        <p class="contact-lead">
+          Have an interesting project, a technical question, or want to discuss security implementations? Fill out the encrypted form or connect directly through standard ports.
+        </p>
+        
+        <div class="contact-cards-stack">
+          <!-- Telephone Card -->
+          <div class="contact-meta-card" id="contact-phone-card">
+            <div class="contact-icon-box" aria-hidden="true">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+            <div class="contact-details">
+              <span>Secure Voice Line</span>
+              <a href="tel:7530041112">+91 75300 41112</a>
+            </div>
+          </div>
+          
+          <!-- Email Card -->
+          <div class="contact-meta-card magenta-theme" id="contact-email-card">
+            <div class="contact-icon-box" aria-hidden="true">
+              <i class="fa-solid fa-envelope-open-text"></i>
+            </div>
+            <div class="contact-details">
+              <span>Electronic Mail</span>
+              <a href="mailto:bhatisapna2006@gmail.com">bhatisapna2006@gmail.com</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="socials-stack">
+          <h3 class="socials-title">Public Key Credentials</h3>
+          <div class="social-glow-buttons">
+            <a href="https://www.linkedin.com/in/sapna-s-467bb833a" target="_blank" rel="noopener noreferrer" class="social-glow-btn linkedin-glow" aria-label="LinkedIn Profile Link" id="btn-social-linkedin">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/sapnabhati" target="_blank" rel="noopener noreferrer" class="social-glow-btn github-glow" aria-label="GitHub Profile Link" id="btn-social-github">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Secure Encrypted Form -->
+      <div class="secure-form-container cyber-panel" id="secure-form-panel">
+        <form class="cyber-form" id="portfolio-contact-form">
+          <div class="form-group">
+            <label for="form-name" class="mono">UID_NAME</label>
+            <input type="text" id="form-name" class="cyber-input" placeholder="Enter full name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="form-email" class="mono">UID_EMAIL</label>
+            <input type="email" id="form-email" class="cyber-input" placeholder="Enter electronic address" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="form-msg" class="mono">SECURE_MSG</label>
+            <textarea id="form-msg" class="cyber-input" placeholder="Write message details..." required></textarea>
+          </div>
+          
+          <button type="submit" class="cyber-btn border-glow-cyan" id="btn-submit-message">
+            <i class="fa-solid fa-shield-halved"></i> Transmit Packet
+          </button>
+        </form>
+        
+        <!-- Secure form submission success overlay -->
+        <div class="form-notification" id="contact-success-overlay">
+          <i class="fa-solid fa-circle-check"></i>
+          <h4>TRANSMISSION SECURED</h4>
+          <p id="contact-success-msg">PACKET SHA-256 CHECK: OK. MESSAGE DEPOSITED SUCCESSFULLY.</p>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- ==========================================
+       GUESTBOOK TERMINAL FEEDBACK SECTION
+       ========================================== -->
+  <section class="feedback" id="feedback">
+    <div class="feedback-container">
+      
+      <!-- Terminal display for guest feedback logs -->
+      <div class="terminal cyber-panel guestbook-console" id="guestbook-terminal">
+        <div class="terminal-header">
+          <div class="terminal-buttons" aria-hidden="true">
+            <span class="terminal-btn term-close"></span>
+            <span class="terminal-btn term-min"></span>
+            <span class="terminal-btn term-max"></span>
+          </div>
+          <div class="terminal-title guestbook-terminal-title">
+            <i class="fa-solid fa-terminal"></i> guest@sapna-bhati-network:~/feedback_logs
+          </div>
+          <div class="mono" style="font-size: 0.75rem; color: var(--neon-magenta)">READ-WRITE</div>
+        </div>
+        <div class="terminal-body">
+          <div class="term-line">
+            <span class="term-prompt mono" style="color: var(--neon-magenta)">guest@sapna-bhati:~$ cat comments.log</span>
+          </div>
+          
+          <!-- Injected dynamic logs from localstorage -->
+          <div class="console-logs" id="feedback-console-logs">
+            <!-- Loading indicator -->
+            <div class="console-standby" id="console-empty-state">
+              <i class="fa-solid fa-circle-nodes"></i>
+              <span class="mono">NO VISITOR LOGS MOUNTED. SUBMIT COMMENTS ON THE RIGHT PORT.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Feedback Form Box -->
+      <div class="feedback-box-wrap" id="feedback-form-box">
+        <span class="contact-sub mono" style="color: var(--neon-magenta)">SYS_FEEDBACK // ANONYMOUS</span>
+        <h2 class="contact-title" style="text-shadow: 0 0 10px rgba(255, 0, 127, 0.05)">Visitor Logs</h2>
+        <p class="contact-lead feedback-lead">
+          Share your feedback, report a vulnerability, or leave a quick status update in the anonymous comment stream. Submitted feedback appends immediately to the digital terminal logs.
+        </p>
+        
+        <form class="feedback-form" id="portfolio-feedback-form">
+          <div class="form-group">
+            <label for="feed-name" class="mono" style="color: var(--neon-magenta)">GUEST_ALIAS</label>
+            <input type="text" id="feed-name" class="cyber-input" placeholder="e.g., net_runner_01" style="border-color: rgba(255, 0, 127, 0.15);" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="feed-email" class="mono" style="color: var(--neon-magenta)">GUEST_PORT_EMAIL</label>
+            <input type="email" id="feed-email" class="cyber-input" placeholder="e.g., alias@net.io" style="border-color: rgba(255, 0, 127, 0.15);" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="feed-msg" class="mono" style="color: var(--neon-magenta)">GUEST_TRANSMIT</label>
+            <textarea id="feed-msg" class="cyber-input" placeholder="Type comments to write into logs..." style="border-color: rgba(255, 0, 127, 0.15);" required></textarea>
+          </div>
+          
+          <button type="submit" class="cyber-btn cyber-btn-secondary border-glow-magenta" id="btn-submit-feedback">
+            <i class="fa-solid fa-code"></i> Append Log
+          </button>
+        </form>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <p class="mono">&gt; SECURE SYSTEM VERSION 4.2.0-STABLE</p>
+        <p>&copy; 2026 Sapna Bhati. All rights reserved. Designed with military-grade aesthetics.</p>
+      </div>
+      <div class="footer-system-checks">
+        <span>HOSTS: <strong class="ok">1</strong></span>
+        <span>PORT CHECK: <strong class="ok">SECURE</strong></span>
+        <span>REPS LIST: <strong class="ok" id="footer-repos-count">SYNCING...</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       FLOATING CONTROLS & BTT
+       ========================================== -->
+  <!-- Floating settings controls -->
+  <div class="cyber-settings-bar" id="settings-widget">
+    <button class="settings-toggle-btn active" id="btn-toggle-rain" aria-label="Toggle Digital Rain Canvas" title="Toggle Background Animation">
+      <i class="fa-solid fa-wand-magic-sparkles"></i>
+    </button>
+    <button class="settings-toggle-btn" id="btn-toggle-audio" aria-label="Toggle Audio Cues" title="Toggle Sound Feedback">
+      <i class="fa-solid fa-volume-xmark"></i>
+    </button>
+  </div>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Scroll Back to Top" title="Scroll to Top">
+    <i class="fa-solid fa-shield-up"></i>
+  </button>
+
+  <!-- Notification Toast Alert -->
+  <div class="cyber-toast" id="system-toast" aria-live="assertive">
+    <i class="fa-solid fa-circle-exclamation"></i>
+    <span class="mono" id="toast-message">SYSTEM NOTIFICATION INITIATED</span>
+  </div>
+
+  <!-- Custom Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
